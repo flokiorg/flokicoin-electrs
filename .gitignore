@@ -1,0 +1,10 @@
+target
+*db/
+*.log
+*.sublime*
+*~
+*.pyc
+result
+.direnv
+.com
+commits.sh
